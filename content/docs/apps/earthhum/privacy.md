@@ -3,7 +3,7 @@ title: Privacy policy
 description: How Earthhum handles on-device data, analytics, purchases, and support requests.
 ---
 
-Effective December 10, 2026. Earthhum for iPhone and Android (`io.xtech.earthhum`) is provided by Xanthous Tech LLC ("we"). This policy explains what information Earthhum processes, how it is used, and the choices you have.
+Effective December 10, 2026. Earthhum for iPhone and Android is provided by Xanthous Tech LLC ("we"). This policy explains what information Earthhum processes, how it is used, and the choices you have.
 
 ## On-device audio and storage
 
